@@ -1,0 +1,192 @@
+body {
+    background-image: linear-gradient(to right, rgb(50, 50, 50), rgb(134, 133, 133), rgb(50, 50, 50));
+    direction: rtl;
+    unicode-bidi: embed;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.header {
+    background-image: linear-gradient(to bottom, black, gray);
+    width: 100%;
+    max-width: 1232px;
+    height: 300px;
+    padding: 10px 15px;
+    border-radius: 2px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header:hover {
+    transition: 1s;
+    box-shadow: 0 0 50px black;
+}
+
+.header h3 {
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #333;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s, transform 0.3s;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links a:hover {
+    transform: scale(1.1);
+    color: #ffcc00;
+}
+
+.contact-container {
+    width: 90%;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.contact-container h2 {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.contact-container p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.contact-info {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    text-align: right;
+}
+
+.info-item {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.contact-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-actions a {
+    display: block;
+    width: 100%;
+    padding: 14px 0;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+    box-sizing: border-box;
+}
+
+.btn-call-direct {
+    background-color: #ff6600;
+    color: white;
+}
+
+.btn-call-direct:hover {
+    background-color: #e65c00;
+    transform: scale(1.02);
+}
+
+
+.btn-whatsapp-direct {
+    background-color: #25D366;
+    color: white;
+}
+
+.btn-whatsapp-direct:hover {
+    background-color: #1ed760;
+    transform: scale(1.02);
+}
+
+.btn-facebook-direct {
+    background-color: #1877F2;
+    color: white;
+}
+
+.btn-facebook-direct:hover {
+    background-color: #0d62d1;
+    transform: scale(1.02);
+}
+
+@media (max-width: 768px) {
+    .header {
+        height: 200px;
+    }
+
+    .header h3 {
+        font-size: 22px;
+    }
+
+    .navbar {
+        padding: 10px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .contact-container {
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .contact-container h2 {
+        font-size: 20px;
+    }
+
+    .contact-actions a {
+        font-size: 16px;
+        padding: 12px 0;
+    }
+}
